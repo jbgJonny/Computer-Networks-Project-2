@@ -1,0 +1,52 @@
+Jun 02 15:47:16.317 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Jun 02 15:47:16.318 HYPERVISOR: Started on IP = localhost, TCP port = 58182.
+Jun 02 15:47:16.640 HYPERVISOR: exec_cmd: hypervisor version 
+Jun 02 15:47:16.640 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\joaob\OneDrive\Desktop\RC2\ProjetoRedes2Final\project-files\dynamips 
+Jun 02 15:47:16.644 GENERAL: working_dir=C:\Users\joaob\OneDrive\Desktop\RC2\ProjetoRedes2Final\project-files\dynamips
+Jun 02 15:47:16.644 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\joaob\OneDrive\Desktop\RC2\ProjetoRedes2Final\project-files\dynamips\8ef5eb8e-d85f-4a06-879e-ff462dc67e92 
+Jun 02 15:47:16.644 GENERAL: working_dir=C:\Users\joaob\OneDrive\Desktop\RC2\ProjetoRedes2Final\project-files\dynamips\8ef5eb8e-d85f-4a06-879e-ff462dc67e92
+Jun 02 15:47:16.644 HYPERVISOR: exec_cmd: vm create Router2 1 c2691 
+Jun 02 15:47:16.644 VM: VM Router2 created.
+Jun 02 15:47:16.644 HYPERVISOR: exec_cmd: vm set_con_tcp_port Router2 5000 
+Jun 02 15:47:16.644 HYPERVISOR: exec_cmd: c2691 get_mac_addr Router2 
+Jun 02 15:47:16.644 HYPERVISOR: exec_cmd: vm set_disk0 Router2 0 
+Jun 02 15:47:16.644 HYPERVISOR: exec_cmd: vm set_exec_area Router2 64 
+Jun 02 15:47:16.650 HYPERVISOR: exec_cmd: vm set_ios Router2 C:/Users/joaob/GNS3/images/IOS/c2691-entservicesk9-mz.124-13b.image 
+Jun 02 15:47:16.650 HYPERVISOR: exec_cmd: c2691 set_mac_addr Router2 c001.4a20.0000 
+Jun 02 15:47:16.650 HYPERVISOR: exec_cmd: vm set_nvram Router2 256 
+Jun 02 15:47:16.650 HYPERVISOR: exec_cmd: vm set_ram Router2 192 
+Jun 02 15:47:16.650 HYPERVISOR: exec_cmd: vm get_status Router2 
+Jun 02 15:47:16.650 HYPERVISOR: exec_cmd: vm slot_add_binding Router2 1 0 NM-1FE-TX 
+Jun 02 15:47:16.650 HYPERVISOR: exec_cmd: vm get_status Router2 
+Jun 02 15:47:16.650 HYPERVISOR: exec_cmd: vm slot_add_binding Router2 0 16 WIC-2T 
+Jun 02 15:47:18.400 HYPERVISOR: exec_cmd: nio create_udp udp-08a347e6-d682-47ba-9bef-db313a2dfbcd 10002 127.0.0.1 10003 
+Jun 02 15:47:18.730 HYPERVISOR: exec_cmd: vm slot_add_nio_binding Router2 0 0 udp-08a347e6-d682-47ba-9bef-db313a2dfbcd 
+Jun 02 15:47:18.730 HYPERVISOR: exec_cmd: vm get_status Router2 
+Jun 02 15:47:18.751 HYPERVISOR: exec_cmd: nio create_udp udp-8a9724d1-782c-44a6-9748-7cdafdb1360d 10006 127.0.0.1 10007 
+Jun 02 15:47:18.751 HYPERVISOR: exec_cmd: vm slot_add_nio_binding Router2 0 1 udp-8a9724d1-782c-44a6-9748-7cdafdb1360d 
+Jun 02 15:47:18.751 HYPERVISOR: exec_cmd: vm get_status Router2 
+Jun 02 15:47:18.840 HYPERVISOR: exec_cmd: nio create_udp udp-25df324e-6ace-425f-90ca-75837fd5bdd8 10012 127.0.0.1 10013 
+Jun 02 15:47:18.840 HYPERVISOR: exec_cmd: vm slot_add_nio_binding Router2 0 16 udp-25df324e-6ace-425f-90ca-75837fd5bdd8 
+Jun 02 15:47:18.840 HYPERVISOR: exec_cmd: vm get_status Router2 
+Jun 02 15:47:29.638 HYPERVISOR: exec_cmd: vm create Ghost 0 c2691 
+Jun 02 15:47:29.638 VM: VM Ghost created.
+Jun 02 15:47:29.638 HYPERVISOR: exec_cmd: vm set_ios Ghost C:/Users/joaob/GNS3/images/IOS/c2691-entservicesk9-mz.124-13b.image 
+Jun 02 15:47:29.638 HYPERVISOR: exec_cmd: vm set_ghost_status Ghost 1 
+Jun 02 15:47:29.640 HYPERVISOR: exec_cmd: vm set_ghost_file Ghost C:\Users\joaob\OneDrive\Desktop\RC2\ProjetoRedes2Final\project-files\dynamips\c2691-entservicesk9-mz.124-13b.image-192.ghost 
+Jun 02 15:47:29.640 HYPERVISOR: exec_cmd: vm set_ram Ghost 192 
+Jun 02 15:47:29.640 HYPERVISOR: exec_cmd: vm get_status Ghost 
+Jun 02 15:47:29.642 HYPERVISOR: exec_cmd: vm set_config Ghost configs\i0_startup-config.cfg 
+Jun 02 15:47:29.642 HYPERVISOR: exec_cmd: vm start Ghost 
+Jun 02 15:47:31.757 HYPERVISOR: exec_cmd: vm get_status Ghost 
+Jun 02 15:47:31.758 HYPERVISOR: exec_cmd: vm stop Ghost 
+Jun 02 15:47:31.916 VM: VM Ghost shutdown.
+Jun 02 15:47:31.917 HYPERVISOR: exec_cmd: vm extract_config Ghost 
+Jun 02 15:47:31.918 HYPERVISOR: exec_cmd: vm clean_delete Ghost 
+Jun 02 15:47:31.918 VM: VM Ghost destroyed.
+Jun 02 15:47:31.921 HYPERVISOR: exec_cmd: vm set_ghost_status Router2 2 
+Jun 02 15:47:31.921 HYPERVISOR: exec_cmd: vm set_ghost_file Router2 C:\Users\joaob\OneDrive\Desktop\RC2\ProjetoRedes2Final\project-files\dynamips\c2691-entservicesk9-mz.124-13b.image-192.ghost 
+Jun 02 15:47:31.922 HYPERVISOR: exec_cmd: vm get_status Router2 
+Jun 02 15:47:31.923 HYPERVISOR: exec_cmd: vm set_config Router2 configs\i1_startup-config.cfg configs\i1_private-config.cfg 
+Jun 02 15:47:31.923 HYPERVISOR: exec_cmd: vm start Router2 
+Jun 02 17:51:37.508 HYPERVISOR: exec_cmd: vm extract_config Router2 
+Jun 02 17:51:37.518 HYPERVISOR: exec_cmd: vm extract_config Router2 
